@@ -26,7 +26,7 @@ The capabilities of Graffer are more fully described in the manual distributed w
 * Use gdl/idl procedures to produce Graffer plots programmatically.
 
 ## Screenshot
-![Graffer screenshot](bysun_combo.png)
+[[bysun_combo.png]]
 
 ## Compatibility
 
