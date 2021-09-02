@@ -7,8 +7,8 @@ GRAFFER is a powerful and flexible tool for generating scientific (or other) plo
 GRAFFER (Fortran) has been developed on [Manjaro Linux](http://manjaro.org/), and should work on any Linux or Unix system on which gtk-fortran and plplot can be installed. The following are needed:
 
 * A suitable Fortran compiler: that is one with support for most Fortran 2003 features, the most critical is probably a fully-working `iso_c_binding` module. The F2008 `newunit` construct is used as well. For `gfortran` this means version 4.6 or later.
-* gtk-fortran: A relatively recent snapshot, as some features were added to support Graffer.
-* plplot: Exactly version 5.9.9 (the linewidth API will change in the next release).
+* gtk-fortran: A relatively recent snapshot, as some features were added to support Graffer, not GTK4 version.
+* plplot: Tested with 5.15
 * cmake and pdflatex: are needed to build Graffer.
 * gdl (or idl): is needed to evaluate functions.
 
